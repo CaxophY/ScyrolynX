@@ -1,14 +1,13 @@
 # Hi, I'm Henry 👋
 
-Founder of **ScyrolynX**.
+Founder of **CaxophY**.
 
-I'm building ScyrolynX into a software company focused on backend engineering, cloud infrastructure, intelligent automation, and SaaS products.
+I'm building CaxophY into a software company focused on backend engineering, cloud infrastructure, intelligent automation, and SaaS products.
 
 ---
 
 ## 🚀 Current Focus
 
-- SEO writing
 - Backend Development
 - Cloud Engineering
 - DevOps
@@ -18,9 +17,9 @@ I'm building ScyrolynX into a software company focused on backend engineering, c
 
 ---
 
-## 🏗️ ScyrolynX
+## 🏗️ CaxophY
 
-ScyrolynX helps businesses automate repetitive work, build scalable software, and modernize their infrastructure.
+CaxophY helps businesses automate repetitive work, build scalable software, and modernize their infrastructure.
 
 Our long-term vision is to transform real-world business solutions into scalable SaaS products.
 
